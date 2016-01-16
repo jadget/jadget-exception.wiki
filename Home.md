@@ -60,7 +60,7 @@ public enum MyErrors implements ErrorCode {
 
 To use the error code simply attach it to the exception with the `withErrorCode()` method. Example:
 ```java
-throw new MyException("ouch").withErrorCode(MyErrorCode.SOME_ERROR);
+throw new MyException("ouch").withErrorCode(MyErrors.SOME_ERROR);
 ```
 
 ## Error Scopes
