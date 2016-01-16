@@ -53,3 +53,6 @@ To use the error code simply attach it to the exception with the `withErrorCode(
 ```java
 throw new MyException("ouch").withErrorCode(MyErrorCode.SOME_ERROR);
 ```
+
+## Error Scopes
+to be documented
